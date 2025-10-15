@@ -1,0 +1,97 @@
+{
+  "categories": [
+    {"name": "Loving Caffeine", "color": "#ff7a00", "sort": 1},
+    {"name": "Non-Coffee", "color": "#4ade80", "sort": 2},
+    {"name": "Specialty Coffee", "color": "#8b5cf6", "sort": 3},
+    {"name": "Tea & Infusions", "color": "#22d3ee", "sort": 4},
+    {"name": "Iced Coffee", "color": "#60a5fa", "sort": 5},
+    {"name": "Iced Non-Coffee", "color": "#facc15", "sort": 6},
+    {"name": "Smoothies", "color": "#f472b6", "sort": 7},
+    {"name": "Frappes", "color": "#c084fc", "sort": 8},
+    {"name": "Extras", "color": "#a3a3a3", "sort": 9},
+    {"name": "Pizza", "color": "#f87171", "sort": 10},
+    {"name": "Brunch", "color": "#fb923c", "sort": 11}
+  ],
+
+  "products": [
+
+    {"name": "Espresso", "price": 18, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+    {"name": "Americano", "price": 40, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+    {"name": "Capuccino", "price": 53, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+    {"name": "Latte", "price": 58, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+    {"name": "Mocha", "price": 62, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+    {"name": "Caramel Macchiato", "price": 65, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+    {"name": "Flat White", "price": 68, "category": "__REPLACE_ID_LOVING_CAFFEINE__", "colorTag": "#ff7a00"},
+
+    {"name": "Matcha", "price": 56, "category": "__REPLACE_ID_NON-COFFEE__", "colorTag": "#4ade80"},
+    {"name": "Taro", "price": 56, "category": "__REPLACE_ID_NON-COFFEE__", "colorTag": "#4ade80"},
+    {"name": "Chocolate", "price": 56, "category": "__REPLACE_ID_NON-COFFEE__", "colorTag": "#4ade80"},
+    {"name": "Chai", "price": 58, "category": "__REPLACE_ID_NON-COFFEE__", "colorTag": "#4ade80"},
+    {"name": "Golden Milk", "price": 60, "category": "__REPLACE_ID_NON-COFFEE__", "colorTag": "#4ade80"},
+
+    {"name": "Aeropress", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+    {"name": "V60", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+    {"name": "Origami", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+    {"name": "Kalita", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+    {"name": "Chemex", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+    {"name": "French Press", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+    {"name": "Japanese Siphon", "price": 0, "category": "__REPLACE_ID_SPECIALTY_COFFEE__", "colorTag": "#8b5cf6"},
+
+    {"name": "Iced Herbal Tea", "price": 40, "category": "__REPLACE_ID_TEA_&_INFUSIONS__", "colorTag": "#22d3ee"},
+    {"name": "Iced Fruit Tea", "price": 69, "category": "__REPLACE_ID_TEA_&_INFUSIONS__", "colorTag": "#22d3ee"},
+    {"name": "Hot Herbal Tea", "price": 35, "category": "__REPLACE_ID_TEA_&_INFUSIONS__", "colorTag": "#22d3ee"},
+    {"name": "Hot Fruit Tea", "price": 62, "category": "__REPLACE_ID_TEA_&_INFUSIONS__", "colorTag": "#22d3ee"},
+
+    {"name": "Americano", "price": 50, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+    {"name": "Latte", "price": 67, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+    {"name": "Cold Brew", "price": 70, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+    {"name": "Mocha", "price": 74, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+    {"name": "Mazapán Latte", "price": 74, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+    {"name": "Espresso Tonic", "price": 75, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+    {"name": "Caramel Macchiato", "price": 77, "category": "__REPLACE_ID_ICED_COFFEE__", "colorTag": "#60a5fa"},
+
+    {"name": "Strawberry Matcha Latte", "price": 60, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Taro Latte", "price": 62, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Matcha Latte", "price": 62, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Mojito", "price": 62, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Saint Fizz", "price": 70, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Mojito Frutos Rojos", "price": 72, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Chai Latte", "price": 72, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+    {"name": "Maracuyá Tonic", "price": 80, "category": "__REPLACE_ID_ICED_NON-COFFEE__", "colorTag": "#facc15"},
+
+    {"name": "Berries", "price": 75, "category": "__REPLACE_ID_SMOOTHIES__", "colorTag": "#f472b6"},
+    {"name": "Strawberry", "price": 75, "category": "__REPLACE_ID_SMOOTHIES__", "colorTag": "#f472b6"},
+    {"name": "Kiwi", "price": 75, "category": "__REPLACE_ID_SMOOTHIES__", "colorTag": "#f472b6"},
+    {"name": "Mango", "price": 75, "category": "__REPLACE_ID_SMOOTHIES__", "colorTag": "#f472b6"},
+    {"name": "Piña-Coco", "price": 80, "category": "__REPLACE_ID_SMOOTHIES__", "colorTag": "#f472b6"},
+
+    {"name": "Capuccino", "price": 65, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Matcha", "price": 70, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Taro", "price": 70, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Chocolate", "price": 70, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Oreo", "price": 75, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Mazapán", "price": 75, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Mocha", "price": 75, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+    {"name": "Chai", "price": 85, "category": "__REPLACE_ID_FRAPPES__", "colorTag": "#c084fc"},
+
+    {"name": "Crema Batida", "price": 5, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Leche Deslactosada / Light", "price": 6, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Syrup Shot 1883", "price": 9, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Leche de Almendra / Coco", "price": 10, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Leche de Avena", "price": 15, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Tapioca", "price": 10, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Perlas Explosivas", "price": 10, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+    {"name": "Shot Extra de Café", "price": 10, "category": "__REPLACE_ID_EXTRAS__", "colorTag": "#a3a3a3"},
+
+    {"name": "Di' Napoli", "price": 65, "category": "__REPLACE_ID_PIZZA__", "colorTag": "#f87171"},
+    {"name": "Fiamma Rustica", "price": 65, "category": "__REPLACE_ID_PIZZA__", "colorTag": "#f87171"},
+    {"name": "Bosco Fiorito", "price": 65, "category": "__REPLACE_ID_PIZZA__", "colorTag": "#f87171"},
+    {"name": "Serata Toscana", "price": 75, "category": "__REPLACE_ID_PIZZA__", "colorTag": "#f87171"},
+
+    {"name": "Saint-Dwich", "price": 55, "category": "__REPLACE_ID_BRUNCH__", "colorTag": "#fb923c"},
+    {"name": "The Golden One", "price": 78, "category": "__REPLACE_ID_BRUNCH__", "colorTag": "#fb923c"},
+    {"name": "A-B-Ciabatta", "price": 78, "category": "__REPLACE_ID_BRUNCH__", "colorTag": "#fb923c"},
+    {"name": "Sweet & Savory", "price": 98, "category": "__REPLACE_ID_BRUNCH__", "colorTag": "#fb923c"},
+    {"name": "Ciabatasty", "price": 98, "category": "__REPLACE_ID_BRUNCH__", "colorTag": "#fb923c"}
+  ]
+}

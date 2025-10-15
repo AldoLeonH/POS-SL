@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saint Latte — Cocina (Scrum Board)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    body {
+      background: #0b0b0f;
+      color: #fff;
+      font-family: 'Inter', system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #13131a;
+      padding: 16px;
+      font-size: 22px;
+      font-weight: 700;
+      border-bottom: 1px solid #222;
+    }
+
+    .board {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 12px;
+      padding: 12px;
+      overflow-x: auto;
+    }
+
+    .column {
+      background: #1b1b24;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .column h2 {
+      text-align: center;
+      padding: 12px;
+      margin: 0;
+      background: #2a2a3a;
+      border-bottom: 1px solid #333;
+      font-size: 18px;
+    }
+
+    .list {
+      flex: 1;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto;
+    }
+
+    .card {
+      background: #262635;
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 0 0 6px #0006;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: grab;
+    }
+    .card:active {
+      cursor: grabbing;
+      transform: scale(1.02);
+      box-shadow: 0 0 12px #4ade80aa;
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+
+    .lines {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .note {
+      font-size: 12px;
+      opacity: 0.8;
+      margin-left: 6px;
+    }
+
+    .total {
+      text-align: right;
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
+    .empty {
+      text-align: center;
+      opacity: 0.6;
+      font-size: 13px;
+      padding: 20px;
+    }
+
+    /* Colores por estado */
+    .col-pending h2 { background: #f87171; }
+    .col-preparing h2 { background: #facc15; color: #000; }
+    .col-ready h2 { background: #4ade80; color: #000; }
+  </style>
+</head>
+<body>
+  <header>
+  ☕ Saint Latte — Cocina
+  <button id="btnClearReady" style="
+    float: right;
+    background: #f87171;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-weight: 700;
+    cursor: pointer;
+  ">🧹 Depurar Listos</button>
+</header>
+
+  <div class="board">
+    <div class="column col-pending">
+      <h2>Pendientes</h2>
+      <div id="pending" class="list"></div>
+    </div>
+    <div class="column col-preparing">
+      <h2>En preparación</h2>
+      <div id="preparing" class="list"></div>
+    </div>
+    <div class="column col-ready">
+      <h2>Listos</h2>
+      <div id="ready" class="list"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./kds.js"></script>
+</body>
+</html>

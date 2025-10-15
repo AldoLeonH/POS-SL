@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saint Latte — POS</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <section class="left">
+      <div class="search">
+        <input id="search" placeholder="Buscar producto…" autocomplete="off">
+      </div>
+      <div id="tabs" class="tabs"></div>
+      <div id="products" class="products"></div>
+      <div id="emptyList" class="empty" style="display:none">No hay productos para esta categoría.</div>
+    </section>
+
+    <section class="right">
+      <div class="ticket-header">
+        <h2>Ticket</h2>
+        <div id="ticketCount">0 items</div>
+      </div>
+      <div id="ticket" class="ticket-items"></div>
+      <div class="footer">
+        <div class="summary">
+          <span>Total</span>
+          <span id="grandTotal">$0</span>
+        </div>
+        <div class="actions">
+          <button id="btnClear" class="btn warn">Vaciar</button>
+          <button id="btnSend" class="btn primary">Enviar a cocina</button>
+        </div>
+      </div>
+    </section>
+  </div>
+<!-- Modal de personalización -->
+<div id="modalOverlay" class="overlay" style="display:none">
+  <div class="modal">
+    <h3 id="modalTitle"></h3>
+
+    <div class="group">
+      <label>Tipo de leche</label>
+      <select id="milkSelect">
+        <option value="Entera">Entera</option>
+        <option value="Deslactosada">Deslactosada</option>
+        <option value="Light">Light</option>
+        <option value="Almendra">Almendra</option>
+        <option value="Avena">Avena</option>
+        <option value="Coco">Coco</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label>Dulzor</label>
+      <select id="sugarSelect">
+        <option value="Normal">Normal</option>
+        <option value="Sin azúcar">Sin azúcar</option>
+        <option value="Miel">Miel</option>
+        <option value="Splenda">Splenda</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label>Extras</label>
+      <div id="extrasList" class="extras"></div>
+    </div>
+
+    <div class="actions">
+      <button id="btnCancel" class="btn warn">Cancelar</button>
+      <button id="btnAdd" class="btn primary">Agregar</button>
+    </div>
+  </div>
+</div>
+
+  <!-- Firebase y lógica del POS -->
+  <script type="module" src="./pos.js"></script>
+</body>
+</html>
